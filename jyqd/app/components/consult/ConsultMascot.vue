@@ -1,0 +1,111 @@
+<script setup>
+defineProps({
+  size: {
+    type: Number,
+    default: 56
+  }
+})
+</script>
+
+<template>
+  <svg
+    viewBox="0 0 72 72"
+    :width="size"
+    :height="size"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <circle
+      cx="36"
+      cy="36"
+      r="34"
+      fill="#1B3A5C"
+    />
+    <circle
+      cx="36"
+      cy="38"
+      r="22"
+      fill="#FFE8C8"
+    />
+    <path
+      d="M18 28 L36 18 L54 28 L36 34 Z"
+      fill="#16304C"
+    />
+    <rect
+      x="32"
+      y="28"
+      width="8"
+      height="6"
+      rx="1"
+      fill="#16304C"
+    />
+    <path
+      d="M50 28 V40"
+      stroke="#C9A961"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <circle
+      cx="50"
+      cy="42"
+      r="2.5"
+      fill="#C9A961"
+    />
+    <circle
+      cx="29"
+      cy="40"
+      r="2.4"
+      fill="#1B3A5C"
+    />
+    <circle
+      cx="43"
+      cy="40"
+      r="2.4"
+      fill="#1B3A5C"
+    />
+    <circle
+      cx="29.7"
+      cy="39.3"
+      r="0.7"
+      fill="#fff"
+    />
+    <circle
+      cx="43.7"
+      cy="39.3"
+      r="0.7"
+      fill="#fff"
+    />
+    <ellipse
+      cx="24"
+      cy="45"
+      rx="3.2"
+      ry="1.8"
+      fill="#F5B7A0"
+      opacity="0.7"
+    />
+    <ellipse
+      cx="48"
+      cy="45"
+      rx="3.2"
+      ry="1.8"
+      fill="#F5B7A0"
+      opacity="0.7"
+    />
+    <path
+      d="M30 48 Q36 53 42 48"
+      stroke="#1B3A5C"
+      stroke-width="1.8"
+      stroke-linecap="round"
+      fill="none"
+    />
+    <path
+      d="M22 58 Q36 63 50 58"
+      stroke="#C9A961"
+      stroke-width="1.6"
+      stroke-linecap="round"
+      fill="none"
+      opacity="0.85"
+    />
+  </svg>
+</template>
